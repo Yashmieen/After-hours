@@ -44,6 +44,28 @@ All amounts are stored and computed in **integer minor units** (e.g., paise/cent
 
 ---
 
+## How the AI CFO Works
+
+The Personal AI CFO uses a combination of deterministic financial calculations and Google Gemini to provide financial insights.
+
+### Working Process
+
+1. Users enter their business information, including income, expenses, products, and invoices.
+2. The application stores this information in MongoDB.
+3. TypeScript financial services retrieve and process the recorded data.
+4. The system calculates important financial metrics such as net profit, profit margin, and cash flow.
+5. When a user asks a financial question, the application identifies the user's intent and retrieves the relevant financial information.
+6. Google Gemini can help explain the financial results in natural language.
+7. If the Gemini API is unavailable, the application uses its built-in deterministic local CFO engine.
+
+### Main Benefits
+
+- Simplifies financial information.
+- Helps businesses understand their financial performance.
+- Provides cash flow projections.
+- Identifies potential financial risks.
+- Supports better business decisions.
+
 ## Local Development Setup
 
 ### Prerequisites
